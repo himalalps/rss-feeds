@@ -13,8 +13,12 @@ logger = logging.getLogger(__name__)
 def run_all_feeds():
     """Run all Python scripts in the feed_generators directory.
 
+    A generator that fails is logged and annotated as a warning, but it does
+    not fail the run: one broken source must not block every other feed from
+    being generated and committed.
+
     Returns:
-        int: Exit code (0 for success, 1 if any script failed)
+        int: Exit code (always 0; failures are reported instead of returned)
     """
     feed_generators_dir = os.path.dirname(os.path.abspath(__file__))
     skip_scripts = []
@@ -54,8 +58,15 @@ def run_all_feeds():
         logger.error(f"\nFailed feeds:")
         for script in failed_scripts:
             logger.error(f"  ✗ {script}")
-        logger.error(f"\nERROR: {len(failed_scripts)} feed(s) failed to generate")
-        return 1
+        logger.warning(
+            f"\n{len(failed_scripts)} feed(s) failed to generate; "
+            "continuing so the remaining feeds are still committed"
+        )
+        # Annotate the run without failing the job.
+        print(
+            f"::warning::{len(failed_scripts)} feed(s) failed to generate: "
+            f"{', '.join(failed_scripts)}"
+        )
 
     logger.info(f"{'='*60}\n")
     return 0

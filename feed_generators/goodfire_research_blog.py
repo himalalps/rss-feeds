@@ -1,5 +1,6 @@
 """Generate a feed for the Goodfire research index."""
 
+import json
 import sys
 from urllib.parse import urljoin
 
@@ -20,8 +21,10 @@ USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
 )
-# Each card renders its byline as "<author> · <date>" inside .index-meta.
-META_SEPARATOR = "·"
+# The index is rendered client-side from a JSON payload embedded in the page,
+# so the server-rendered HTML no longer contains any post cards.
+POSTS_SCRIPT_ID = "gf-posts"
+RESEARCH_KIND = "research"
 
 
 def fetch_research_html():
@@ -41,54 +44,60 @@ def fetch_research_html():
         raise
 
 
-def extract_text(element):
-    """Return an element's text with collapsed whitespace."""
-    if element is None:
+def collapse_whitespace(value):
+    """Return a string with runs of whitespace collapsed to single spaces."""
+    if value is None:
         return ""
-    return " ".join(element.get_text().split())
+    return " ".join(str(value).split())
 
 
-def parse_meta(meta_element):
-    """Split an .index-meta line into its author and date halves."""
-    if meta_element is None:
-        return "", None
+def extract_posts(html_content):
+    """Return the decoded `gf-posts` payload embedded in the index page."""
+    soup = BeautifulSoup(html_content, "html.parser")
+    script = soup.find("script", {"type": "application/json", "id": POSTS_SCRIPT_ID})
+    if script is None:
+        raise ValueError(f"Could not find the #{POSTS_SCRIPT_ID} payload in the page")
 
-    parts = []
-    for span in meta_element.find_all("span"):
-        # The "·" between author and date is decorative and aria-hidden.
-        if span.get("aria-hidden") == "true":
-            continue
-        text = extract_text(span)
-        if text and text != META_SEPARATOR:
-            parts.append(text)
+    try:
+        posts = json.loads(script.get_text())
+    except json.JSONDecodeError as error:
+        raise ValueError(
+            f"Could not decode the #{POSTS_SCRIPT_ID} payload: {error}"
+        ) from error
 
-    if not parts:
-        return "", None
-
-    # The date is the trailing span; anything before it is the author line.
-    date = parse_date(parts[-1])
-    if date is None:
-        return " ".join(parts), None
-    return " ".join(parts[:-1]), date
+    if not isinstance(posts, list):
+        raise ValueError(
+            f"Unexpected #{POSTS_SCRIPT_ID} payload type: {type(posts).__name__}"
+        )
+    return posts
 
 
-def parse_index_item(item):
-    """Build an article dict from a single research card."""
-    href = item.get("href")
+def parse_post(post):
+    """Build an article dict from a single payload entry."""
+    href = post.get("href")
     if not href:
         return None
     link = urljoin(RESEARCH_URL, href)
 
-    title = extract_text(item.select_one("h2"))
-    author, date = parse_meta(item.select_one(".index-meta"))
-    tags = [extract_text(tag) for tag in item.select(".tag-tile")]
+    title = collapse_whitespace(post.get("title"))
+    author = collapse_whitespace(post.get("authors"))
+    summary = collapse_whitespace(post.get("summary"))
+
+    raw_tags = post.get("tags")
+    if not isinstance(raw_tags, list):
+        raw_tags = []
+    tags = [collapse_whitespace(tag) for tag in raw_tags]
     tags = [tag for tag in tags if tag]
 
+    date = parse_date(post.get("date"))
     if date is None:
         logger.warning(f"Could not parse the publication date of {link}")
 
-    # The cards carry no summary, so the byline and tags are the description.
-    description = " — ".join(part for part in [", ".join(tags), author] if part)
+    # Entries carry a real summary; fall back to the tag/byline line when one
+    # is missing.
+    description = summary or " — ".join(
+        part for part in [", ".join(tags), author] if part
+    )
 
     article = {
         "title": title,
@@ -106,14 +115,16 @@ def parse_index_item(item):
 
 
 def parse_research_html(html_content):
-    """Extract every research post from the server-rendered index."""
-    soup = BeautifulSoup(html_content, "html.parser")
+    """Extract every research post from the embedded index payload."""
     articles = []
     seen_links = set()
 
-    for item in soup.select("a.index-item"):
+    for post in extract_posts(html_content):
+        if not isinstance(post, dict) or post.get("kind") != RESEARCH_KIND:
+            continue
+
         try:
-            article = parse_index_item(item)
+            article = parse_post(post)
         except (AttributeError, TypeError, ValueError) as error:
             logger.warning(f"Could not parse research item: {error}")
             continue
