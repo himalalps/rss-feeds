@@ -42,10 +42,18 @@ zero or more project tags; the first tag becomes the entry category.
 
 Goodfire's research index moved from `goodfire.ai` to `goodfire.com`, which is
 why an earlier `goodfire.ai` generator was removed; this feed reads the `.com`
-listing. Each card carries an `<author> · <date>` byline and no summary, so the
-description is composed from the card's tags and byline. The site serves
-`text/html` without a charset, so the generator decodes the response as UTF-8
-explicitly instead of relying on `requests` guessing ISO-8859-1.
+listing. The listing is rendered client-side from a `gf-posts` JSON payload
+embedded in the page, so the generator reads that payload and keeps only the
+`research` entries. An entry's summary becomes the description, its first tag
+becomes the category, and its `href` is the entry link, which points at an
+external paper or post for some entries. The site serves `text/html` without a
+charset, so the generator decodes the response as UTF-8 explicitly instead of
+relying on `requests` guessing ISO-8859-1.
+
+A generator that fails no longer fails the workflow. `run_all_feeds.py` logs
+the failing script, adds a GitHub Actions warning annotation and still exits 0,
+so the feeds that did generate are committed instead of being blocked by one
+broken source.
 
 The goal of this project is to generate rss (feed.xml) files from web pages (\*.html) that contain blogs or updates but do not provide a subscribe button or a default RSS feed.
 
