@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:51:01 +0000</lastBuildDate>
+    <item>
+      <title>Announcing SGLang v1.0</title>
+      <link>https://lmsys.org/blog/2026-12-04-sglang-v1/</link>
+      <description>Today we are pleased to announce the release of [SGLang v1.0.0](https://github.com/sgl-project/sglang/releases/tag/v1.0.0). SGLang is an open-source inference framework for text-only and multimodal LLMs, as well as diffusion models. This release does not center on a single new feature. It consolidates the capabilities developed through the v0.5 series, and it begins the v1.x line with clearer rules for compatibility and upgrades.</description>
+      <guid isPermaLink="false">https://lmsys.org/blog/2026-12-04-sglang-v1/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang</title>
       <link>https://lmsys.org/blog/2026-12-02-paged-experts/</link>
