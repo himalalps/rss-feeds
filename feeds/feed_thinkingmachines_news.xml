@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:20:01 +0000</lastBuildDate>
     <item>
       <title>Training LLMs to Predict World Events (Guest Post with Mantic)</title>
       <link>https://thinkingmachines.ai/news/training-llms-to-predict-world-events/</link>
@@ -126,6 +126,14 @@
       <description>by Thinking Machines</description>
       <author>Thinking Machines</author>
       <guid isPermaLink="false">https://thinkingmachines.ai/news/inkling-2-mini/</guid>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inkling 2 Mini Base</title>
+      <link>https://thinkingmachines.ai/news/inkling-2-mini-base/</link>
+      <description>by Thinking Machines</description>
+      <author>Thinking Machines</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/news/inkling-2-mini-base/</guid>
       <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
