@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:08:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:30:29 +0000</lastBuildDate>
     <item>
       <title>Circuits Updates — December 2026A short update on new evals and improvements for natural language autoencoders.</title>
       <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
