@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:29:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:22:07 +0000</lastBuildDate>
+    <item>
+      <title>Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput</title>
+      <link>https://lmsys.org/blog/2026-12-16-glm53-mxfp4-h200/</link>
+      <description>MXFP4 compresses MoE expert weights, freeing GPU memory for long-context inference. In matched deployments with four GPUs each for prefill (P) and decode (D), [GLM-5.3-Flash-MXFP4](https://huggingface.co/ant-intl/GLM-5.3-Flash-MXFP4) reduces target-model GPU memory usage by roughly 40% compared with [the FP8 model released by Z.ai](https://huggingface.co/zai-org/GLM-5.3-Flash). This leaves more room for KV caches and alternative deployment topologies. H200 has no native FP4 matrix multiplication support, so our W4A8 implementation expands compressed weights to FP8 for computation. Execution and serving optimizations are needed to make full use of the storage advantage.</description>
+      <guid isPermaLink="false">https://lmsys.org/blog/2026-12-16-glm53-mxfp4-h200/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Generative Retrieval in SGLang: Production-Scale Constrained Beam Search</title>
       <link>https://lmsys.org/blog/2026-12-11-sglang-generative-retrieval/</link>
