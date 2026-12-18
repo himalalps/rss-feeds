@@ -3,74 +3,74 @@
   <channel>
     <title>Thinking Machines Lab - Connectionism</title>
     <link>https://thinkingmachines.ai/blog/</link>
-    <description>Shared science and news from the team</description>
+    <description>Shared science from the team</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:47:54 +0000</lastBuildDate>
     <item>
-      <title>The Future Worth Building Is HumanThinking MachinesJul 10, 2026</title>
-      <link>https://thinkingmachines.ai/blog/the-future-worth-building-is-human/</link>
-      <description>by Thinking Machines</description>
-      <author>Thinking Machines</author>
-      <guid isPermaLink="false">https://thinkingmachines.ai/blog/the-future-worth-building-is-human/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>On-Policy DistillationKevin Lu in collaboration with others at Thinking MachinesOct 27, 2025</title>
-      <link>https://thinkingmachines.ai/blog/on-policy-distillation/</link>
-      <description>by Kevin Lu in collaboration with others at Thinking Machines</description>
-      <author>Kevin Lu in collaboration with others at Thinking Machines</author>
-      <guid isPermaLink="false">https://thinkingmachines.ai/blog/on-policy-distillation/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Modular ManifoldsJeremy BernsteinSep 26, 2025</title>
-      <link>https://thinkingmachines.ai/blog/modular-manifolds/</link>
-      <description>by Jeremy Bernstein</description>
-      <author>Jeremy Bernstein</author>
-      <guid isPermaLink="false">https://thinkingmachines.ai/blog/modular-manifolds/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LoRA Without RegretJohn Schulman in collaboration with others at Thinking MachinesSep 29, 2025</title>
-      <link>https://thinkingmachines.ai/blog/lora/</link>
-      <description>by John Schulman in collaboration with others at Thinking Machines</description>
-      <author>John Schulman in collaboration with others at Thinking Machines</author>
-      <guid isPermaLink="false">https://thinkingmachines.ai/blog/lora/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Interaction Models: A Scalable Approach to Human-AI CollaborationThinking MachinesMay 11, 2026</title>
-      <link>https://thinkingmachines.ai/blog/interaction-models/</link>
-      <description>by Thinking Machines</description>
-      <author>Thinking Machines</author>
-      <guid isPermaLink="false">https://thinkingmachines.ai/blog/interaction-models/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>End‑to‑End 4‑Bit TrainingJack Cook in collaboration with others at Thinking MachinesNov 13, 2026</title>
+      <title>End‑to‑End 4‑Bit Training</title>
       <link>https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</link>
       <description>by Jack Cook in collaboration with others at Thinking Machines</description>
       <author>Jack Cook in collaboration with others at Thinking Machines</author>
       <guid isPermaLink="false">https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Defeating Nondeterminism in LLM InferenceHorace He in collaboration with others at Thinking MachinesSep 10, 2025</title>
-      <link>https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/</link>
-      <description>by Horace He in collaboration with others at Thinking Machines</description>
-      <author>Horace He in collaboration with others at Thinking Machines</author>
-      <guid isPermaLink="false">https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Safe Path to Open WeightsThinking MachinesJul 31, 2026</title>
+      <title>A Safe Path to Open Weights</title>
       <link>https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/</link>
       <description>by Thinking Machines</description>
       <author>Thinking Machines</author>
       <guid isPermaLink="false">https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/</guid>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Future Worth Building Is Human</title>
+      <link>https://thinkingmachines.ai/blog/the-future-worth-building-is-human/</link>
+      <description>by Thinking Machines</description>
+      <author>Thinking Machines</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/blog/the-future-worth-building-is-human/</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Interaction Models: A Scalable Approach to Human-AI Collaboration</title>
+      <link>https://thinkingmachines.ai/blog/interaction-models/</link>
+      <description>by Thinking Machines</description>
+      <author>Thinking Machines</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/blog/interaction-models/</guid>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>On-Policy Distillation</title>
+      <link>https://thinkingmachines.ai/blog/on-policy-distillation/</link>
+      <description>by Kevin Lu in collaboration with others at Thinking Machines</description>
+      <author>Kevin Lu in collaboration with others at Thinking Machines</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/blog/on-policy-distillation/</guid>
+      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>LoRA Without Regret</title>
+      <link>https://thinkingmachines.ai/blog/lora/</link>
+      <description>by John Schulman in collaboration with others at Thinking Machines</description>
+      <author>John Schulman in collaboration with others at Thinking Machines</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/blog/lora/</guid>
+      <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Modular Manifolds</title>
+      <link>https://thinkingmachines.ai/blog/modular-manifolds/</link>
+      <description>by Jeremy Bernstein</description>
+      <author>Jeremy Bernstein</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/blog/modular-manifolds/</guid>
+      <pubDate>Fri, 26 Sep 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Defeating Nondeterminism in LLM Inference</title>
+      <link>https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/</link>
+      <description>by Horace He in collaboration with others at Thinking Machines</description>
+      <author>Horace He in collaboration with others at Thinking Machines</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/</guid>
+      <pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
