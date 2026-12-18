@@ -15,8 +15,10 @@ logger = setup_logging(__name__)
 
 def extract_title(card):
     """Extract title using multiple fallback selectors."""
+    # The listing renders the title as <h2 class="post-title">; match the
+    # class first so a change of heading level still finds the title.
     selectors = [
-        "div[class='post-title']",
+        ".post-title",
         "h2",
         "h3",
         ".title",
@@ -81,9 +83,13 @@ def extract_articles(soup):
                 continue
             seen_links.add(link)
 
-            # Extract date from time element
-            date_elem = item.select_one("time.desktop-time")
-            date_text = date_elem.get_text(strip=True) if date_elem else None
+            # Extract date from time element. Each post carries a single <time>
+            # element; prefer its machine-readable datetime attribute over the
+            # rendered text.
+            date_elem = item.select_one("time[datetime]") or item.select_one("time")
+            date_text = None
+            if date_elem:
+                date_text = date_elem.get("datetime") or date_elem.get_text(strip=True)
             pub_date = parse_date(date_text) or stable_fallback_date(link)
 
             # Extract title
