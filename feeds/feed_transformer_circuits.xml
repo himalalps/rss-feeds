@@ -7,12 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:48:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:39:46 +0000</lastBuildDate>
     <item>
       <title>Circuits Updates — December 2026A short update on new evals and improvements for natural language autoencoders.</title>
       <link>https://transformer-circuits.pub/2026/december-update/index.html</link>
       <description>Circuits Updates — December 2026A short update on new evals and improvements for natural language autoencoders.</description>
       <guid isPermaLink="false">https://transformer-circuits.pub/2026/december-update/index.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How many neurons does a model use to store someone’s birthday?Some facts have an interpretable neuron, but many can’t be understood by looking at one neuron at a time.</title>
+      <link>https://transformer-circuits.pub/2026/birthyears/index.html</link>
+      <description>. Circuits Updates —</description>
+      <guid isPermaLink="false">https://transformer-circuits.pub/2026/birthyears/index.html</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

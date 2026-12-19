@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:48:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:39:27 +0000</lastBuildDate>
+    <item>
+      <title>TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks</title>
+      <link>https://thinkingmachines.ai/news/tinkerbench/</link>
+      <description>by Thinking Machines</description>
+      <author>Thinking Machines</author>
+      <guid isPermaLink="false">https://thinkingmachines.ai/news/tinkerbench/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Inkling Interaction</title>
       <link>https://thinkingmachines.ai/news/inkling-interaction/</link>
