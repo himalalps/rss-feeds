@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:10:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:37:28 +0000</lastBuildDate>
+    <item>
+      <title>Optimizing DeepSeek-V4.1-Flash on H200 with SGLang PD Disaggregation — Part II</title>
+      <link>https://lmsys.org/blog/2026-12-23-deepseek-v41-flash-h200-1p1d/</link>
+      <description>**SGLang base commit** [`fba287ba3613bb3d0d997b1c655bcaddd6f1e2d6`](https://github.com/sgl-project/sglang/commit/fba287ba3613bb3d0d997b1c655bcaddd6f1e2d6) · **Checkpoint** DeepSeek-V4.1-Flash-1017 · **Hardware** 8 × NVIDIA H200</description>
+      <guid isPermaLink="false">https://lmsys.org/blog/2026-12-23-deepseek-v41-flash-h200-1p1d/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput</title>
       <link>https://lmsys.org/blog/2026-12-16-glm53-mxfp4-h200/</link>
