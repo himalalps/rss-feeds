@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:37:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:25:19 +0000</lastBuildDate>
     <item>
       <title>Optimizing DeepSeek-V4.1-Flash on H200 with SGLang PD Disaggregation — Part II</title>
       <link>https://lmsys.org/blog/2026-12-23-deepseek-v41-flash-h200-1p1d/</link>
@@ -23,13 +23,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Generative Retrieval in SGLang: Production-Scale Constrained Beam Search</title>
-      <link>https://lmsys.org/blog/2026-12-11-sglang-generative-retrieval/</link>
-      <description>With [SGLang v1.0.0](https://github.com/sgl-project/sglang/releases/tag/v1.0.0), developers can now serve generative retrieval (GR) models for search and recommendation directly in SGLang, using the same inference engine they already use for chat and scoring. Instead of generating text, these models generate ranked lists of valid catalog items, from products and videos to job listings and candidate profiles.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-12-11-sglang-generative-retrieval/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Qwen3.8-Flash-Next on AMD Instinct™ MI355X: Fast Serving and Optimization with SGLang</title>
       <link>https://lmsys.org/blog/2026-12-08-qwen38-flash-next-mi355x/</link>
       <description>On a single AMD Instinct™ MI355X GPU, we served Qwen3.8-Flash-Next with SGLang at a total throughput of **232,600 tokens/s** across 80 concurrent coding agents. With one agent, P90 interactivity reached **391 tokens/s per user**. We measured both on InferenceX AgentX, which replays multi-turn coding sessions.</description>
@@ -42,13 +35,6 @@
       <description>Today we are pleased to announce the release of [SGLang v1.0.0](https://github.com/sgl-project/sglang/releases/tag/v1.0.0). SGLang is an open-source inference framework for text-only and multimodal LLMs, as well as diffusion models. This release does not center on a single new feature. It consolidates the capabilities developed through the v0.5 series, and it begins the v1.x line with clearer rules for compatibility and upgrades.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-12-04-sglang-v1/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang</title>
-      <link>https://lmsys.org/blog/2026-12-02-paged-experts/</link>
-      <description>Mixture-of-Experts (MoE) models are now a popular shape of open-weight LLMs, and most of their parameters are experts. A token only uses `top_k` of the `E` experts in each layer, but every expert has to be somewhere the GPU can reach quickly, and a consumer GPU has 8–16 GB of VRAM: Qwen3-30B-A3B in 4-bit is 17 GB, its FP8 version 31 GB, Qwen3-Next-80B-A3B in NVFP4 about 48 GB.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-12-02-paged-experts/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>SGLang and Miles Add Day-0 Support for Amazon Ergo</title>
@@ -72,13 +58,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>True On-Policy RL: Bit-Exact Rollout and Training with SGLang and Miles</title>
-      <link>https://lmsys.org/blog/2026-11-23-miles-true-on-policy/</link>
-      <description>True on-policy RL with SGLang and Miles makes the trainer reproduce rollout log-probabilities bit for bit. The article covers the design, training results, and performance costs across model families, including how exactness separates kernel mismatch from weight lag in asynchronous training.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-11-23-miles-true-on-policy/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Toward the Decode Limit: ERNIE 5.5 Flash at 1074 tokens/s on SGLang</title>
       <link>https://lmsys.org/blog/2026-11-23-ernie55-flash-low-latency/</link>
       <description>We have added low-latency decoding support for ERNIE 5.5 Flash to SGLang and optimized it end to end. On four SM100 GPUs, BS=1, 55K input tokens and 1K output tokens, we introduced low-latency GEMM and tensor parallelism, integrated DSpark speculative decoding, iteratively tuned compute-communication fusion, multi-stream execution and PDL, and completed optimizations including MegaLLMoE, attention dataflow restructuring and One-Pass mHC. With the final configuration of attention TP4 and MoE TP4, **decoding reaches 1074 tokens/s at a simulated mean DSpark acceptance length of 5.5, and about 1310 tokens/s with DSpark block size 7 at a simulated acceptance length of 7.2.**</description>
@@ -91,13 +70,6 @@
       <description>We optimized disaggregated DeepSeek-V4.1-Flash serving on H20-3e by tuning prefill and decode parallelism, supporting BCG with prefill CP and bounded SWA replay, and speeding up Indexer kernels. Compared with TP4, the final configuration cut mean end-to-end latency by **65.5%** and delivered **2.91×** the output throughput.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-11-19-deepseek-v41-h20/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Humming in SGLang: Flexible Low-Bit Kernels for Efficient MoE Serving</title>
-      <link>https://lmsys.org/blog/2026-11-18-humming-sglang/</link>
-      <description>[Humming](https://github.com/vllm-project/humming/tree/v0.1.18) is a lightweight, JIT-compiled kernel library for quantized dense and mixture-of-experts (MoE) inference. Its SGLang integration connects low-bit checkpoints to specialized kernels while preserving the framework’s routing, scheduling, and distributed execution.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-11-18-humming-sglang/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>SGLang Summit 2026 Recap: Building Open AI Infrastructure Together</title>
@@ -128,13 +100,6 @@
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>LMSYS Org Launches SGLang Consortium with NVIDIA, AMD, Intel, Google, Meta, Thinking Machines Lab, Cloudflare, Modal and RadixArk to Advance Open-Source AI Inference</title>
-      <link>https://lmsys.org/blog/2026-11-12-sglang-consortium/</link>
-      <description>*Hardware, model and infrastructure leaders join SGLang’s maintainers to advance efficient inference for growing AI ecosystem*</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-11-12-sglang-consortium/</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Unified Memory in SGLang: One Arena for Every Token Lifetime</title>
       <link>https://lmsys.org/blog/2026-11-11-unified-memory/</link>
       <description>**TL;DR.**</description>
@@ -147,13 +112,6 @@
       <description>In this post, we explain why SGLang (and ML infra in general) is moving towards larger GPU kernels, called **megakernels**, and what makes one different from a normal kernel. We built one for [Muse Spark Open](https://www.lmsys.org/blog/2026-10-15-meta-muse-spark-open), from scratch in CUDA C++ and PTX, and it takes decoding **517 → 1,109 tok/s** on Blackwell GPUs.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-11-05-muse-spark-open-ultrafast/</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Optimizing DeepSeek-V4.1 on H200 with SGLang PD Disaggregation</title>
-      <link>https://lmsys.org/blog/2026-11-05-deepseek-v41-h200-pd-optimization/</link>
-      <description>We optimized DeepSeek-V4.1-Flash on an eight-GPU H200 SGLang deployment with a 1P1D configuration: four GPUs for Prefill and four for Decode. The work followed the bottlenecks found in profiling: shape-sensitive Indexer GEMMs, unnecessary late-layer token computation, MoE output communication, full-context scoring in candidate consumers, and repeated score-epilogue memory traffic.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-11-05-deepseek-v41-h200-pd-optimization/</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>XM-Sparse: Pushing the Throughput Frontier of Sparse Attention with Netpreme X-Mem™</title>
@@ -196,13 +154,6 @@
       <description>- **Problem and diagnosis ·** Native NVFP4 RL can become unstable late in training. We examine quantization, activation scaling, KV caches, and execution paths, then study how their errors affect updates.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-10-25-minite/</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>More Than DeepInfer: What SGLang Delivers</title>
-      <link>https://lmsys.org/blog/2026-10-24-dsv41-deepinfer/</link>
-      <description>**TL;DR**</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-10-24-dsv41-deepinfer/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Announcing the SGLang AWS Trainium Plugin Beta</title>
@@ -254,25 +205,11 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SGLang and Miles on NVIDIA Vera Rubin</title>
-      <link>https://lmsys.org/blog/2026-10-09-vera-rubin/</link>
-      <description>We had early access to two NVIDIA Vera Rubin nodes (8 GPUs) and used them to bring SGLang and Miles up on the platform: SGLang for inference and Miles for RL training. On the inference side, we tuned SGLang for Kimi K3 NVFP4: this post covers what we changed in the attention, MoE/communication and KDA kernels, and how much each change bought. On the training side, Miles, which uses SGLang for rollout and Megatron for training, runs RL end to end on Vera Rubin out of the box, including agentic RL with sandboxes on the Vera CPU.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-10-09-vera-rubin/</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Scaling JEV-like Decision Models with SGLang</title>
       <link>https://lmsys.org/blog/2026-09-25-sglang-decision-models/</link>
       <description>A customer asks whether an order has shipped. An agent already has the order ID and three possible next actions: query the order-status service, search general delivery-policy documentation, or ask the customer for the ID. Before it can act, it needs to choose.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-09-25-sglang-decision-models/</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Accelerating Long-Context and Agentic Inference with NVFP4 KV Cache</title>
-      <link>https://lmsys.org/blog/2026-09-16-nvfp4-kv-cache/</link>
-      <description>The KV cache is a fundamental building block of the modern LLM inference system. The context from multiple conversation rounds in agent sessions is cached as *keys* and *values* (KV) in GPU memory, allowing the model to reuse them during subsequent decoding steps. When generating each new token, the new query token attends to the relevant past KV tokens from the KV cache. As context windows grow, storing and reading KV cache puts increasing pressure on GPU memory capacity and bandwidth.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-09-16-nvfp4-kv-cache/</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>SGLang and Miles Add Day-0 Support for DeepSeek-V4.1</title>
@@ -352,13 +289,6 @@
       <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SGLang and Miles Add Day-0 Support for Qwen3.8</title>
-      <link>https://lmsys.org/blog/2026-08-12-qwen3-8-day0-support/</link>
-      <description>We are excited to announce Day-0 support for **[Qwen3.8-2.4T-A95B](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B)** in SGLang and Miles.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-08-12-qwen3-8-day0-support/</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Unified Radix Cache: One Tree for Hybrid Model Prefix Caching</title>
       <link>https://lmsys.org/blog/2026-08-11-unified-radix-cache/</link>
       <description>Prefix caching reuses KV when requests share the same token prefix. Under full attention, once the KV for a shared prefix is computed, it remains valid as more tokens are appended. A later request with the same prefix can reuse those KV entries instead of recomputing them during prefill. SGLang tracks this mapping with a radix tree keyed by token sequences. Before prefill, the tree finds the longest reusable prefix and returns its KV locations to the scheduler.</description>
@@ -394,25 +324,11 @@
       <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SpecForge v0.3.0: a Unified Disaggregated and Colocated Speculative Decoding Stack, and New Open SpecBundle Draft Models</title>
-      <link>https://lmsys.org/blog/2026-08-04-specforge-v0-3/</link>
-      <description>When we first released [SpecForge](https://www.lmsys.org/blog/2025-07-25-spec-forge/), a training job owned both the frozen target model and the draft model being optimized. This made EAGLE3 draft-model training practical and directly compatible with SGLang, but it also tied two very different workloads to the same process lifecycle and resource topology.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-08-04-specforge-v0-3/</guid>
-      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>RadixArk Joins Forces with Google to Bring Full SGLang Features to TPUs</title>
       <link>https://lmsys.org/blog/2026-07-30-sglang-google-tpu/</link>
       <description>RadixArk and Google Cloud are partnering to bring [SGLang](https://github.com/sgl-project/sglang) to TPUs, giving developers ultimate flexibility for running workloads on their choice of hardware.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-07-30-sglang-google-tpu/</guid>
       <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Towards Blackwell-Native 8-bit and 4-bit RL: End-to-End MXFP8 and NVFP4 RL in Miles</title>
-      <link>https://lmsys.org/blog/2026-07-29-mxfp8-nvfp4-rl/</link>
-      <description>&gt; TL;DR: We implemented two Blackwell-native RL recipes in Miles: end-to-end MXFP8 and per-token NVFP4 for MoE experts. Both are supported by fine-grained precision control across checkpoint conversion, Megatron training, SGLang rollout, and live weight updates. MXFP8 covers rollout, forward propagation, weight-gradient GEMMs, and data-gradient GEMMs. NVFP4 uses online per-token activation scaling for its MoE expert path, and both formats support high-precision or dequantized backward modes. In a Qwen3-30B-A3B recipe ablation on 8x B200, BF16 and all five low-precision configurations have closely overlapping raw reward curves, while MXFP8 and NVFP4 reduce rollout time.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-07-29-mxfp8-nvfp4-rl/</guid>
-      <pubDate>Wed, 29 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Toward a Cleaner Quantization Stack in SGLang</title>
@@ -427,13 +343,6 @@
       <description>We are excited to announce Day-0 support for **[Kimi K3](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart)**</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-07-27-kimi-k3-day0-support/</guid>
       <pubDate>Mon, 27 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OPD Support in Miles</title>
-      <link>https://lmsys.org/blog/2026-07-18-opd-support-in-miles/</link>
-      <description>We recently implemented **On-Policy Distillation (OPD) as an important feature in Miles**. OPD is now integrated into Miles rollout and training flow, so users can train a student model either solely with a teacher model's guidance, or combine teacher guidance with GRPO/PPO-style reinforcement learning objectives.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-07-18-opd-support-in-miles/</guid>
-      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>SGLang and Miles Add Day-0 Support for Inkling, a Frontier Multimodal Model</title>
@@ -455,13 +364,6 @@
       <description>DeepSeek-V4 RL is now supported in Miles on AMD Instinct™ MI355X GPUs with ROCm™! RL requires SGLang rollout and Megatron training to implement the same policy closely enough that token probabilities remain aligned, even as Miles repeatedly transfers updated weights back to the live rollout engine.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-07-10-rocm-miles-dsv4/</guid>
       <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Accelerating SGLang HiCache with Netpreme X-Mem™ MPU</title>
-      <link>https://lmsys.org/blog/2026-06-27-netpreme-xmem/</link>
-      <description>&gt; Netpreme X-Mem™ Memory Processing Unit (MPU) makes SGLang HiCache faster and more scalable by augmenting the slower Host DRAM offload tier with a purpose-built high-bandwidth KV memory tier.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-06-27-netpreme-xmem/</guid>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>DSpark in SGLang: Speculative Decoding with Confidence-Driven, Variable-Length Verification</title>
@@ -497,13 +399,6 @@
       <description>SGLang-JAX now supports efficient serving of inclusionAI's Ling-2.6-1T on TPU v7x. With a working baseline in place, profiling pointed to the Mixture-of-Experts (MoE) path as the main bottleneck: each layer scatters tokens across 32 JAX devices (two per v7x chip), runs the expert FFNs, and gathers the outputs back. This post focuses first on Fused MoE V2, a new Pallas kernel that fuses scatter, expert FFN, and gather while overlapping TPU compute and data movement.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-06-17-ling-2-6-tpu/</guid>
       <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The next generation of speculative decoding: DFlash and Spec V2</title>
-      <link>https://lmsys.org/blog/2026-06-15-next-generation-speculative-decoding-dflash-v2/</link>
-      <description>Using Modal and Z Lab's DFlash speculative decoding models with SGLang’s newly default Spec V2 engine, you can achieve state-of-the-art latencies for LLM inference serving. Our new, jointly-released DFlash model for Qwen 3.5 397B-A17B achieves higher throughput than both the baseline model and native MTP speculation in all the settings we benchmarked. At concurrency 1 on the HumanEval coding dataset, it achieves &gt;4.3x the throughput of baseline and 1.5x the throughput of MTP.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-06-15-next-generation-speculative-decoding-dflash-v2/</guid>
-      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Announcing the Recipient of the 2026 LMSYS PhD Fellowship</title>
@@ -546,13 +441,6 @@
       <description>The SGLang and AMD team has worked closely to unlock competitive Total Cost of Ownership (TCO) for large-scale DeepSeek-R1 disaggregated inference on AMD Instinct™ MI355X GPUs. Building on [SGLang](https://github.com/sgl-project/sglang)'s serving framework and AMD's [MoRI](https://github.com/ROCm/mori) communication library, we demonstrate that AMD achieves competitive — and at key operating points, superior — TCO compared to NVIDIA B200 running Dynamo + TRT-LLM. These results are validated by [InferenceX](https://github.com/SemiAnalysisAI/InferenceX), SemiAnalysis's open-source continuous benchmark platform that tests across hundreds of GPUs with a [live dashboard](https://inferencex.com).</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2026-05-28-mori/</guid>
       <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Updating 1T parameters in seconds — P2P weight transfer in Large Scale Distributed RL</title>
-      <link>https://lmsys.org/blog/2026-04-29-p2p-update/</link>
-      <description>We introduced a **RDMA-based, Peer to Peer weight update** mechanism for RL workloads in SGLang as a supplement to traditional NCCL broadcast methods, compatible with all major open source models. By utilizing a source-side **CPU engine replica** and **P2P RDMA transfers** via Mooncake TransferEngine, we speed up weight transfer times for 1T-parameter Kimi-K2 7 times (53 seconds -&gt; 7.2 seconds), at the cost of one additional inference engine replica (32G) per training rank on CPU memory. These optimizations minimize network redundancy and allow inference servers to resume rollout significantly faster.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-04-29-p2p-update/</guid>
-      <pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>DeepSeek-V4 on Day 0: From Fast Inference to Verified RL with SGLang and Miles</title>
@@ -611,13 +499,6 @@
       <pubDate>Thu, 19 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SGLang-Diffusion: Advanced Optimizations for Production-Ready Video Generation</title>
-      <link>https://lmsys.org/blog/2026-02-16-sglang-diffusion-advanced-optimizations/</link>
-      <description>Following our [two-month progress update](https://lmsys.org/blog/2026-01-16-sglang-diffusion/), we're excited to share a</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-02-16-sglang-diffusion-advanced-optimizations/</guid>
-      <pubDate>Mon, 16 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Unleashing Computational Power: Ultimate Latency Optimization of Qwen3 and Qwen3-VL on AMD MI300X Series</title>
       <link>https://lmsys.org/blog/2026-02-11-Qwen-latency/</link>
       <description>Qwen is a series of large-scale, high-performance Large Language Models (LLMs) developed by the Qwen Team of Alibaba Cloud. From the first generation to the latest third-generation flagship models, all Qwen variants have undergone dedicated training and fine-grained tuning, endowing them with strong instruction-following capabilities, efficient deployability for interactive AI applications, and robust performance in solving complex tasks. As flagship models in the Qwen3 family, Qwen3-235B and Qwen3-VL-235B have achieved comprehensive multi-dimensional improvements and have been widely deployed at scale in the Qwen APP.</description>
@@ -646,13 +527,6 @@
       <pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Pipeline Parallelism in SGLang: Scaling to Million-Token Contexts and Beyond</title>
-      <link>https://lmsys.org/blog/2026-01-15-chunked-pipeline/</link>
-      <description>We are excited to introduce SGLang's highly optimized Pipeline Parallelism (PP) implementation, specifically engineered to tackle the challenges of ultra-long context inference. By integrating **Chunked Pipeline Parallelism**, **Asynchronous P2P Communication**, and a simple yet effective **Dynamic Chunking mechanism**, this PP design achieves industry-leading performance while ensuring seamless compatibility with other parallel strategies, PD Disaggregation, and HiCache. In multi-node deployments, scaling to PP4 TP8 with this implementation yields a **3.31× Prefill Throughput for DeepSeek-V3.1** on an H20 cluster compared to TP8 when the chunked prefill size is set to 12K, significantly outperforming the TP32 solution (2.54×) by a **30.5% margin**. This highlights PP's inherent architectural advantage for large-scale, cross-node scaling over pure TP. Furthermore, our implementation also delivers up to a **67.9% reduction in TTFT** while maintaining an **82.8% strong scaling efficiency**, providing a highly efficient, open-source path for scaling trillion-parameter models for ultra-long context.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2026-01-15-chunked-pipeline/</guid>
-      <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>EPD Disaggregation: Elastic Encoder Scaling for Vision-Language Models in SGLang</title>
       <link>https://lmsys.org/blog/2026-01-12-epd/</link>
       <description>&gt; We introduce Encoder-Prefill-Decode (EPD) Disaggregation in SGLang, a novel architecture that separates vision encoding from language processing in Vision-Language Models (VLMs).  This can enable:</description>
@@ -674,13 +548,6 @@
       <pubDate>Fri, 19 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Mini-SGLang: Efficient Inference Engine in a Nutshell</title>
-      <link>https://lmsys.org/blog/2025-12-17-minisgl/</link>
-      <description>We're excited to introduce **Mini-SGLang**, a lightweight yet high-performance inference framework for Large Language Models (LLMs). Derived from the [SGLang](https://github.com/sgl-project/sglang) project, Mini-SGLang is designed to demystify the complexities of modern serving systems. Despite its compact codebase, it retains the advanced features that define state-of-the-art performance, including **Radix Attention** for efficient KV cache reuse, **Chunked Prefill** for controlled memory footprint, **Overlap Scheduling** for reduced CPU overhead, and **Tensor Parallelism** for scalable distributed serving. With an OpenAI-compatible API and out-of-the-box support for models like Llama-3 and Qwen-3, Mini-SGLang serves as both a capable inference engine and a transparent reference implementation for researchers and developers.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2025-12-17-minisgl/</guid>
-      <pubDate>Wed, 17 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>SGLang Day-0 Support for MiMo-V2-Flash Model</title>
       <link>https://lmsys.org/blog/2025-12-16-mimo-v2-flash/</link>
       <description>[XiaomiMiMo/MiMo-V2-Flash](https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash), with 309B total parameters and 15B activated parameters, is a new inference-centric model designed to maximize decoding efficiency. It is based on two key designs: **sliding window attention** and **multi-layer MTP**. MiMo-V2-Flash is explicitly co-designed for real-world serving workloads, enabling flexible tradeoffs between throughput and latency on different hardware. Combined with SGLang’s optimized Spec v2 runtime, which provides near-zero-overhead support for multi-layer MTP and efficient SWA execution, MiMo-V2-Flash delivers balanced TPOT and throughput on H200. In this blog, we will introduce the model and SGLang's efficient support.</description>
@@ -693,13 +560,6 @@
       <description>**Jan 28th Update**: NVIDIA just released their Nemotron 3 Nano model in NVFP4 precision. This model is supported by SGLang out of the box and it uses a new method called Quantization-Aware Distillation (QAD) to maintain accuracy on NVFP4 while delivering 4x throughput on B200 compared to FP8-H100. You can download the NVFP4 checkpoints [here](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4) and run them using this [NVIDIA Brev launchable](https://brev.nvidia.com/launchable/deploy?launchableID=env-386BHXsTBKROX8F2WBCbQP6S6qt).</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2025-12-15-run-nvidia-nemotron-3-nano/</guid>
       <pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Let Tensors Fly — Accelerating Large Model Weight Loading with R-Fork</title>
-      <link>https://lmsys.org/blog/2025-12-10-rfork/</link>
-      <description>&gt; We introduce **Tensor R-Fork** (stands for Tensor Remote Fork), a novel weight loading methodology that leverages **efficient inter-node device-to-device interconnect** to load tensors from a running SGLang instance to a new instance with **zero-copy**.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2025-12-10-rfork/</guid>
-      <pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Boost SGLang Inference: Native NVIDIA Model Optimizer Integration for Seamless Quantization and Deployment</title>
@@ -730,13 +590,6 @@
       <pubDate>Sun, 23 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing Miles — RL Framework To Fire Up Large-Scale MoE Training</title>
-      <link>https://lmsys.org/blog/2025-11-19-miles/</link>
-      <description>&gt; *A journey of a thousand miles is made one small step at a time.*</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2025-11-19-miles/</guid>
-      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>🚀 AutoRound Meets SGLang: Enabling Quantized Model Inference with AutoRound</title>
       <link>https://lmsys.org/blog/2025-11-13-AutoRound/</link>
       <description>We are thrilled to announce an official collaboration between [**SGLang**](https://github.com/sgl-project/sglang) and [**AutoRound**](https://github.com/intel/auto-round), enabling low-bit quantization for efficient LLM inference.</description>
@@ -756,13 +609,6 @@
       <description>We are excited to announce day-one support for the new flagship model, MiniMax M2, on SGLang. The MiniMax M2 redefines efficiency for agents: it is a compact, fast, and cost-effective Mixture of Experts (MoE) model (230 billion total parameters, 10 billion active) built for elite performance in coding and agentic tasks, all while maintaining powerful general intelligence. With only 10B activated parameters, M2 delivers the sophisticated, end-to-end tool-use performance expected from leading models, but in a streamlined form factor that makes deployment and scaling easier than ever.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2025-11-04-miminmax-m2/</guid>
       <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Optimizing GPT-OSS on NVIDIA DGX Spark: Getting the Most Out of Your Spark</title>
-      <link>https://lmsys.org/blog/2025-11-03-gpt-oss-on-nvidia-dgx-spark/</link>
-      <description>We’ve got some exciting updates about the **NVIDIA DGX Spark**\! In the week following the official launch, we collaborated closely with NVIDIA and successfully brought **GPT-OSS 20B** and **GPT-OSS 120B** support to **SGLang** on the DGX Spark. The results are impressive: around **70 tokens/s** on GPT-OSS 20B and **50 tokens/s** on GPT-OSS 120B, which is state-of-the-art so far, and makes running a **local coding agent** on the DGX Spark fully viable.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2025-11-03-gpt-oss-on-nvidia-dgx-spark/</guid>
-      <pubDate>Mon, 03 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>SGLang-Jax: An Open-Source Solution for Native TPU Inference</title>
@@ -835,13 +681,6 @@
       <pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>LongCat-Flash: Deploying Meituan's Agentic Model with SGLang</title>
-      <link>https://lmsys.org/blog/2025-09-01-sglang-longcat-flash/</link>
-      <description>LongCat-Flash, Meituan's open-source Agentic Mixture-of-Experts (MoE) model is now available from huggingface [LongCat-Flash-Chat](https://huggingface.co/meituan-longcat/LongCat-Flash-Chat). Released by Meituan LongCat Team, it features:</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2025-09-01-sglang-longcat-flash/</guid>
-      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Fine-tune and deploy gpt-oss MXFP4: ModelOpt + SGLang</title>
       <link>https://lmsys.org/blog/2025-08-28-gpt-oss-qat/</link>
       <description>(Updated on Aug 29)</description>
@@ -863,25 +702,11 @@
       <pubDate>Thu, 31 Jul 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SpecForge: Accelerating Speculative Decoding Training for SGLang</title>
-      <link>https://lmsys.org/blog/2025-07-25-spec-forge/</link>
-      <description>Speculative decoding is a powerful technique for accelerating Large Language Model (LLM) inference. In this blog post, we are excited to announce the open-sourcing of **[SpecForge](https://github.com/sgl-project/SpecForge)**, our new training framework for Eagle3-based speculative decoding. SpecForge is designed for ease of use and is tightly integrated with the **[SGLang](https://github.com/sgl-project/sglang)** inference engine, enabling a seamless transition from training to deployment.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2025-07-25-spec-forge/</guid>
-      <pubDate>Fri, 25 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Deploying Kimi K2 with PD Disaggregation and Large-Scale Expert Parallelism on 128 H200 GPUs</title>
       <link>https://lmsys.org/blog/2025-07-20-k2-large-scale-ep/</link>
       <description>**Kimi K2 is currently the most advanced open-source Mixture-of-Experts (MoE) model available.**</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2025-07-20-k2-large-scale-ep/</guid>
       <pubDate>Sun, 20 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Accelerating SGLang with Multiple Token Prediction</title>
-      <link>https://lmsys.org/blog/2025-07-17-mtp/</link>
-      <description>SGLang now supports smooth combination of these advanced features: **Multiple Token Prediction (MTP)**, **Large-Scale Expert Parallelism (EP)**, and **Prefill-Decode disaggregation**. This integration delivers **up to 60% higher output throughput** through a new decoding paradigm, better parallelism, and more efficient resource utilization without sacrificing generation quality. If you are serving models, e.g., DeepSeek V3, SGLang now supports MTP as a plug-and-play feature, unlocking immediate performance gains. You can find instruction for reproduction [here](https://github.com/sgl-project/sglang/issues/7998).</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2025-07-17-mtp/</guid>
-      <pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How to support new VLMs into SGLang: A Case Study with NVILA</title>
@@ -975,13 +800,6 @@
       <pubDate>Mon, 01 Jul 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Multimodal Arena is Here!</title>
-      <link>https://lmsys.org/blog/2024-06-27-multimodal/</link>
-      <description>We added image support to [Chatbot Arena](https://lmarena.ai/)! You can now chat with your favorite vision-language models from OpenAI, Anthropic, Google, and most other major LLM providers to help discover how these models stack up against eachother.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2024-06-27-multimodal/</guid>
-      <pubDate>Thu, 27 Jun 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Introducing Hard Prompts Category in Chatbot Arena</title>
       <link>https://lmsys.org/blog/2024-05-17-category-hard/</link>
       <description>Introducing **Hard Prompts**, a new and challenging category in the Chatbot Arena [Leaderboard](https://leaderboard.lmsys.org).</description>
@@ -1010,13 +828,6 @@
       <pubDate>Fri, 19 Apr 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>LMSYS Chatbot Arena: Live and Community-Driven LLM Evaluation</title>
-      <link>https://lmsys.org/blog/2024-03-01-policy/</link>
-      <description>Chatbot Arena ([lmarena.ai](https://lmarena.ai)) is an open-source project developed by members from [LMSYS](https://lmarena.ai/?about) and UC Berkeley SkyLab. Our mission is to advance LLM development and understanding through live, open, and community-driven evaluations. We maintain the open evaluation platform for any user to rate LLMs via pairwise comparisons under real-world use cases and publish [leaderboard](https://lmarena.ai/?leaderboard) periodically.</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2024-03-01-policy/</guid>
-      <pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Fast JSON Decoding for Local LLMs with Compressed Finite State Machine</title>
       <link>https://lmsys.org/blog/2024-02-05-compressed-fsm/</link>
       <description>Constraining an LLM to consistently generate valid JSON or YAML that adheres to a specific schema is a critical feature for many applications.</description>
@@ -1029,13 +840,6 @@
       <description>Large Language Models (LLMs) are increasingly utilized for complex tasks that require multiple chained generation calls, advanced prompting techniques, control flow, and interaction with external environments. However, there is a notable deficiency in efficient systems for programming and executing these applications.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2024-01-17-sglang/</guid>
       <pubDate>Wed, 17 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chatbot Arena: New models &amp; Elo system update</title>
-      <link>https://lmsys.org/blog/2023-12-07-leaderboard/</link>
-      <description>Welcome to our latest update on the Chatbot Arena, our open evaluation platform to test the most advanced LLMs. We're excited to share that over **130,000** votes that are now collected to rank the most capable 40+ models! In this blog post, we'll cover the results of several new models:</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2023-12-07-leaderboard/</guid>
-      <pubDate>Thu, 07 Dec 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Break the Sequential Dependency of LLM Inference Using Lookahead Decoding</title>
@@ -1092,13 +896,6 @@
       <description>Many applications have been built on closed-source OpenAI APIs, but now you can effortlessly port them to use open-source alternatives without modifying the code. [FastChat](https://github.com/lm-sys/FastChat)'s OpenAI-compatible API server enables this seamless transition.</description>
       <guid isPermaLink="false">https://lmsys.org/blog/2023-06-09-api-server/</guid>
       <pubDate>Fri, 09 Jun 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chatbot Arena Leaderboard Updates (Week 4)</title>
-      <link>https://lmsys.org/blog/2023-05-25-leaderboard/</link>
-      <description>In this update, we are excited to welcome the following models joining the [Chatbot Arena](https://lmsys.org/blog/2023-05-03-arena/):</description>
-      <guid isPermaLink="false">https://lmsys.org/blog/2023-05-25-leaderboard/</guid>
-      <pubDate>Thu, 25 May 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Chatbot Arena Leaderboard Updates (Week 2)</title>
